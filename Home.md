@@ -1,1 +1,1 @@
-Welcome to the gemini wiki!
+Gemini通过HUB或者交换机镜像端口收集数据，无需修改或者侵入所监视的应用程序，
